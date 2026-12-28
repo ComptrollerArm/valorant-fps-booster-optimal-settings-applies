@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comptrollerarm.github.io/valorant-fps-booster-optimal-settings-applies/sitemap.xml
